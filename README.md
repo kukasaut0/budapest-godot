@@ -1,7 +1,17 @@
 # Budapest in 3D
 
+![The Parliament from the Danube](images/parl_river.jpg)
+
 All 23 districts of Budapest for Godot 4.8, built by Python and Blender scripts from OpenStreetMap: walk, ride a scooter or fly, by day and night, in every season, with traffic.
 This repository is the recipe, not the finished city: a few commands build it on your computer.
+
+| | |
+|---|---|
+| ![Fisherman's Bastion](images/castle_bastion.jpg) | ![Liberty Bridge at night](images/night_liberty.jpg) |
+| ![Pest from the air](images/air_high_pest.jpg) | ![Vajdahunyad castle](images/park_castle_lake.jpg) |
+| ![Andrássy út](images/eye_andrassy.jpg) | ![The Chain Bridge in the mist](images/wx_river_bridge.jpg) |
+
+**[67 pictures in the gallery](GALLERY.md)**
 
 ## Build it
 You need macOS (tested on Apple silicon; Linux should work but is untested), about 15 GB of free disk space, 16 GB of memory, a screen, and

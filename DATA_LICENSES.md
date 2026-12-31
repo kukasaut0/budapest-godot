@@ -20,6 +20,7 @@ The code is under the MIT licence (`LICENSE`). Everything below keeps its own li
 | `assets/budapest/people.bin` | MakeHuman community | CC0 |
 | `assets/budapest/stars.bin` | Olaf Frohn, d3-celestial | BSD 3-Clause (`stars_LICENSE.txt`) |
 | `tools/budapest/models/archangel.npz` | "Gabriel archangel (mesh)" by greypixel geometrics, [Sketchfab](https://sketchfab.com/3d-models/gabriel-archangel-mesh-4c46a504e5c24bf39e326367a22ce0ed) | CC BY 4.0; changed: thinned from 1,000,000 to 8,996 triangles, with one colour each |
+| `images/` | pictures from the game by kukasaut0; some walls show Wikimedia Commons photographs (`tools/hybrid/photos.json`) | CC BY-SA 4.0; map data © OpenStreetMap contributors |
 
 Car names and shapes may be trade marks of their makers; this project has no connection with them.
 
