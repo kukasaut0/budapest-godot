@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" format=4]
+
+[ext_resource type="Shader" path="res://assets/budapest/water.gdshader" id="1_foobv"]
+[ext_resource type="Texture2D" path="res://assets/budapest/noise.res" id="2_hr32v"]
+[ext_resource type="Texture2D" path="res://assets/budapest/shore.res" id="3_fqiip"]
+[ext_resource type="Texture2DArray" path="res://assets/budapest/surf_a.res" id="4_d4oaw"]
+[ext_resource type="Texture2DArray" path="res://assets/budapest/surf_n.res" id="5_r7a1i"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_foobv")
+shader_parameter/surf_a = ExtResource("4_d4oaw")
+shader_parameter/surf_n = ExtResource("5_r7a1i")
+shader_parameter/noise_tex = ExtResource("2_hr32v")
+shader_parameter/lamp_rect = Vector4(0, 0, 0, 0)
+shader_parameter/lamp_rect2 = Vector4(0, 0, 0, 0)
+shader_parameter/shore_tex = ExtResource("3_fqiip")
+shader_parameter/shore_rect = Vector4(-10177.292, -14574.48, 33050, 31810)
+shader_parameter/night = 0.0
+shader_parameter/boats = PackedVector4Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/glow_a = PackedVector4Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/glow_b = PackedVector4Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/glow_c = PackedVector4Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+shader_parameter/glows = 0

@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/budapest/xmas.gdshader" id="1_08be4"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_08be4")
+shader_parameter/lamp_rect = Vector4(0, 0, 0, 0)
+shader_parameter/lamp_rect2 = Vector4(0, 0, 0, 0)
+shader_parameter/night = 0.0

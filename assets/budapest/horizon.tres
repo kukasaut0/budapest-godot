@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/budapest/horizon.gdshader" id="1_2yf4h"]
+[ext_resource type="Texture2D" path="res://assets/budapest/cover.res" id="2_yx5g6"]
+[ext_resource type="Texture2D" path="res://assets/budapest/noise.res" id="3_70dpd"]
+[ext_resource type="Texture2D" path="res://assets/budapest/shore.res" id="4_4v1na"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_2yf4h")
+shader_parameter/cover = ExtResource("2_yx5g6")
+shader_parameter/shore_tex = ExtResource("4_4v1na")
+shader_parameter/noise_tex = ExtResource("3_70dpd")
+shader_parameter/shore_rect = Vector4(-10177.292, -14574.48, 33050, 31810)
+shader_parameter/known = Vector4(-11281.491, -14193.235, 33844.473, 32282.652)

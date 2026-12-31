@@ -1,0 +1,562 @@
+{
+ "vehicles": [
+  "boat",
+  "bus",
+  "rail",
+  "tram"
+ ],
+ "models": {
+  "agrar": [
+   "agrar_base",
+   "agrar_panels"
+  ],
+  "alkotmany": [
+   "alkotmany"
+  ],
+  "allee": [
+   "allee"
+  ],
+  "andrassypalota": [
+   "andrassypalota"
+  ],
+  "anker": [
+   "anker"
+  ],
+  "applied": [
+   "applied_base",
+   "applied_panels"
+  ],
+  "aquincum": [
+   "aquincum"
+  ],
+  "arena": [
+   "arena"
+  ],
+  "arkad": [
+   "arkad"
+  ],
+  "astoria": [
+   "astoria"
+  ],
+  "bakats": [
+   "bakats"
+  ],
+  "barracks": [
+   "barracks"
+  ],
+  "basilica": [
+   "basilica_base"
+  ],
+  "bastion": [
+   "bastion_base"
+  ],
+  "baths": [
+   "baths"
+  ],
+  "beke": [
+   "beke"
+  ],
+  "belvarosi": [
+   "belvarosi_base",
+   "belvarosi_panels"
+  ],
+  "bme": [
+   "bme"
+  ],
+  "budagyongye": [
+   "budagyongye"
+  ],
+  "budaivigado": [
+   "budaivigado"
+  ],
+  "campona": [
+   "campona"
+  ],
+  "chainbridge": [
+   "chainbridge"
+  ],
+  "citadella": [
+   "citadella"
+  ],
+  "continental": [
+   "continental"
+  ],
+  "corinthia": [
+   "corinthia"
+  ],
+  "corvin": [
+   "corvin"
+  ],
+  "county": [
+   "county"
+  ],
+  "deakiskola": [
+   "deakiskola"
+  ],
+  "deaktemplom": [
+   "deaktemplom"
+  ],
+  "drechsler": [
+   "drechsler"
+  ],
+  "dunapalota": [
+   "dunapalota"
+  ],
+  "dunaplaza": [
+   "dunaplaza"
+  ],
+  "elisabeth": [
+   "elisabeth"
+  ],
+  "europeum": [
+   "europeum"
+  ],
+  "felix": [
+   "felix"
+  ],
+  "ferences": [
+   "ferences"
+  ],
+  "fine": [
+   "fine_base"
+  ],
+  "florian": [
+   "florian"
+  ],
+  "foposta": [
+   "foposta"
+  ],
+  "gellertbath": [
+   "gellertbath_base",
+   "gellertbath_panels"
+  ],
+  "geology": [
+   "geology"
+  ],
+  "gresham": [
+   "gresham_base",
+   "gresham_panels"
+  ],
+  "gulbaba": [
+   "gulbaba"
+  ],
+  "halls": [
+   "hall_batthyany",
+   "hall_rakoczi"
+  ],
+  "heroes": [
+   "heroes"
+  ],
+  "hilton": [
+   "hilton"
+  ],
+  "holocaust": [
+   "holocaust"
+  ],
+  "hopp": [
+   "hopp"
+  ],
+  "hospitals": [
+   "hosp_126100930",
+   "hosp_1463533034",
+   "hosp_1550304128",
+   "hosp_183619166",
+   "hosp_198780352",
+   "hosp_201173098",
+   "hosp_201173099",
+   "hosp_201173105",
+   "hosp_201175241",
+   "hosp_201175242",
+   "hosp_241560643",
+   "hosp_249341399",
+   "hosp_249341402",
+   "hosp_249386092",
+   "hosp_249443568",
+   "hosp_250845471",
+   "hosp_261352617",
+   "hosp_279369633",
+   "hosp_310166322",
+   "hosp_312374460",
+   "hosp_37126197",
+   "hosp_42825349",
+   "hosp_741740066",
+   "hosp_81244494"
+  ],
+  "hotels": [
+   "hotel_11897",
+   "hotel_191243451",
+   "hotel_24050409",
+   "hotel_24051070"
+  ],
+  "justice": [
+   "justice_base",
+   "justice_panels"
+  ],
+  "karolyi": [
+   "karolyi"
+  ],
+  "katalin": [
+   "katalin"
+  ],
+  "keleti": [
+   "keleti_base",
+   "keleti_panels"
+  ],
+  "keruleti": [
+   "keruleti"
+  ],
+  "kiscell": [
+   "kiscell"
+  ],
+  "klauzal": [
+   "klauzal"
+  ],
+  "klotild": [
+   "klotild_base",
+   "klotild_panels"
+  ],
+  "koki": [
+   "koki"
+  ],
+  "konyvtar": [
+   "konyvtar"
+  ],
+  "kossuth": [
+   "kossuth"
+  ],
+  "kuria": [
+   "kuria"
+  ],
+  "lanchidpalota": [
+   "lanchidpalota"
+  ],
+  "libertystatue": [
+   "libertystatue"
+  ],
+  "lion": [
+   "chainlion"
+  ],
+  "mailath": [
+   "mailath"
+  ],
+  "maimano": [
+   "maimano"
+  ],
+  "malenkij": [
+   "malenkij"
+  ],
+  "margaretfigure": [
+   "margaretfigure"
+  ],
+  "market": [
+   "market_base"
+  ],
+  "matthias": [
+   "matthias_base"
+  ],
+  "military": [
+   "military"
+  ],
+  "ministry": [
+   "ministry"
+  ],
+  "mnb": [
+   "mnb_base",
+   "mnb_panels"
+  ],
+  "mom": [
+   "mom"
+  ],
+  "momp": [
+   "momp"
+  ],
+  "mta": [
+   "mta_base",
+   "mta_panels"
+  ],
+  "mtakonyvtar": [
+   "mtakonyvtar"
+  ],
+  "mucsarnok": [
+   "mucsarnok_base",
+   "mucsarnok_panels"
+  ],
+  "museum": [
+   "museum"
+  ],
+  "museums": [
+   "mus_143209199",
+   "mus_143209202",
+   "mus_151750042",
+   "mus_165909",
+   "mus_203150162",
+   "mus_206186169",
+   "mus_24322702",
+   "mus_247913789",
+   "mus_250066956",
+   "mus_251713886",
+   "mus_25228706",
+   "mus_256796563",
+   "mus_257779259",
+   "mus_2586811",
+   "mus_285827265",
+   "mus_285827269",
+   "mus_291675669",
+   "mus_292416462",
+   "mus_292417623",
+   "mus_312902403",
+   "mus_331486047",
+   "mus_3482601",
+   "mus_387805424",
+   "mus_390602940",
+   "mus_422419398",
+   "mus_438902164",
+   "mus_481666836",
+   "mus_549794933",
+   "mus_589303565",
+   "mus_671990591",
+   "mus_684490436",
+   "mus_785426409",
+   "mus_916852717"
+  ],
+  "natmuseum": [
+   "natmuseum_base",
+   "natmuseum_panels"
+  ],
+  "neprajz": [
+   "neprajz_base",
+   "neprajz_panels"
+  ],
+  "newyork": [
+   "newyork_base",
+   "newyork_panels"
+  ],
+  "olasz": [
+   "olasz"
+  ],
+  "opera": [
+   "opera_base"
+  ],
+  "operett": [
+   "operett"
+  ],
+  "orokimadas": [
+   "orokimadas"
+  ],
+  "ortodox": [
+   "ortodox"
+  ],
+  "parisi": [
+   "parisi_base",
+   "parisi_panels"
+  ],
+  "piarista": [
+   "piarista"
+  ],
+  "planetarium": [
+   "planetarium"
+  ],
+  "polus": [
+   "polus"
+  ],
+  "rath": [
+   "rath"
+  ],
+  "recsei": [
+   "recsei"
+  ],
+  "roosevelt": [
+   "roosevelt"
+  ],
+  "shops": [
+   "shops"
+  ],
+  "smallmalls": [
+   "mall_104883421",
+   "mall_106395190",
+   "mall_1086876708",
+   "mall_111312985",
+   "mall_1113536209",
+   "mall_121760023",
+   "mall_127554459",
+   "mall_127554465",
+   "mall_144328087",
+   "mall_1527305538",
+   "mall_174148831",
+   "mall_184006477",
+   "mall_186014502",
+   "mall_190437352",
+   "mall_198828340",
+   "mall_218081888",
+   "mall_220325685",
+   "mall_226513153",
+   "mall_24318035",
+   "mall_243722552",
+   "mall_249598711",
+   "mall_249619819",
+   "mall_249619821",
+   "mall_2577573",
+   "mall_28753429",
+   "mall_29247680",
+   "mall_293077694",
+   "mall_32474964",
+   "mall_3748563",
+   "mall_39170100",
+   "mall_43337633",
+   "mall_43447063",
+   "mall_4453882",
+   "mall_568741849",
+   "mall_688696199",
+   "mall_716895339",
+   "mall_72844215",
+   "mall_737076573",
+   "mall_78342617",
+   "mall_89979533"
+  ],
+  "stationhouses": [
+   "stn_108295864",
+   "stn_108724879",
+   "stn_108733376",
+   "stn_108784371",
+   "stn_108784373",
+   "stn_108795043",
+   "stn_109509033",
+   "stn_109789140",
+   "stn_1195576706",
+   "stn_127224187",
+   "stn_128576832",
+   "stn_131181883",
+   "stn_1352448581",
+   "stn_1436369279",
+   "stn_1436369280",
+   "stn_1436369281",
+   "stn_156238679",
+   "stn_184313287",
+   "stn_192082702",
+   "stn_194419087",
+   "stn_227388600",
+   "stn_246853607",
+   "stn_248281317",
+   "stn_253284431",
+   "stn_263592261",
+   "stn_263592266",
+   "stn_264863517",
+   "stn_272759457",
+   "stn_275460510",
+   "stn_286671843",
+   "stn_303526910",
+   "stn_322026799",
+   "stn_322325792",
+   "stn_332058182",
+   "stn_33300733",
+   "stn_33761999",
+   "stn_347623537",
+   "stn_369409129",
+   "stn_395104060",
+   "stn_396603343",
+   "stn_411905276",
+   "stn_415561808",
+   "stn_437032866",
+   "stn_44112148",
+   "stn_467727870",
+   "stn_480246552",
+   "stn_481745852",
+   "stn_49220391",
+   "stn_493656706",
+   "stn_503534196",
+   "stn_503534197",
+   "stn_51406678",
+   "stn_53864636",
+   "stn_53864776",
+   "stn_53864843",
+   "stn_547131570",
+   "stn_547134622",
+   "stn_557816403",
+   "stn_585509038",
+   "stn_592853833",
+   "stn_602557198",
+   "stn_621351604",
+   "stn_626327605",
+   "stn_680607229",
+   "stn_693924580",
+   "stn_87763240",
+   "stn_87763272",
+   "stn_892269508",
+   "stn_892689604",
+   "stn_906786229",
+   "stn_96821991",
+   "stn_96821993",
+   "stn_96822038",
+   "stn_96822041"
+  ],
+  "stores": [
+   "stores"
+  ],
+  "sugar": [
+   "sugar"
+  ],
+  "synagogue": [
+   "synagogue_base"
+  ],
+  "szechenyi": [
+   "szechenyi_base",
+   "szechenyi_panels"
+  ],
+  "szentmihaly": [
+   "szentmihaly"
+  ],
+  "szervita": [
+   "szervita"
+  ],
+  "szilagyi": [
+   "szilagyi"
+  ],
+  "terezvaros": [
+   "terezvaros"
+  ],
+  "termini": [
+   "termini_nyugati_base",
+   "termini_nyugati_panels"
+  ],
+  "terror": [
+   "terror_base",
+   "terror_panels"
+  ],
+  "torvenyszek": [
+   "torvenyszek"
+  ],
+  "tozsde": [
+   "tozsde"
+  ],
+  "tunderpalota": [
+   "tunderpalota"
+  ],
+  "unger": [
+   "unger"
+  ],
+  "vajdahunyad": [
+   "vajdahunyad_base"
+  ],
+  "valaszto": [
+   "valaszto"
+  ],
+  "varkert": [
+   "varkert_base",
+   "varkert_panels"
+  ],
+  "vigado": [
+   "vigado_base",
+   "vigado_panels"
+  ],
+  "walter": [
+   "walter"
+  ],
+  "westend": [
+   "westend"
+  ],
+  "zene": [
+   "zene_base",
+   "zene_panels"
+  ]
+ }
+}

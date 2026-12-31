@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/budapest/tree_far.gdshader" id="1_h40gp"]
+[ext_resource type="Texture2DArray" path="res://assets/budapest/impostor.res" id="2_5yncx"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_h40gp")
+shader_parameter/lamp_rect = Vector4(0, 0, 0, 0)
+shader_parameter/lamp_rect2 = Vector4(0, 0, 0, 0)
+shader_parameter/cam_pos = Vector3(0, 0, 0)
+shader_parameter/ranges = Vector2(110, 250)
+shader_parameter/cam_was = Vector3(0, 0, 0)
+shader_parameter/ranges_was = Vector2(0, 0)
+shader_parameter/turn = 1.0
+shader_parameter/impostor = ExtResource("2_5yncx")
+shader_parameter/grow = 1.0
+shader_parameter/shadow_end = 1600.0

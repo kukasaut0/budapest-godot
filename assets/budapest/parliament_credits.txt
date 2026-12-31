@@ -1,0 +1,26 @@
+Photographs laid on the Parliament model (data/skins/parliament.png), from Wikimedia Commons.
+They are cropped, their exposure and colour evened, and parts covered (statue, flag) patched with other parts of the same picture; the north end uses the south photograph mirrored. The combined picture contains CC BY-SA 4.0 material and may be passed on under CC BY-SA 4.0.
+
+Parlament (Budapest, HU).JPG
+  author: HoremWeb
+  licence: Public domain
+  https://upload.wikimedia.org/wikipedia/commons/c/c2/Parlament_%28Budapest%2C_HU%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  used for: danube
+
+East façade of the Hungarian Parliament Building (Országház) during the changing of the guards.jpg
+  author: Jules Verne Times Two
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/0/02/East_fa%C3%A7ade_of_the_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_during_the_changing_of_the_guards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  used for: east
+
+East façade of Hungarian Parliament Building (Országház) at twilight (composite image).jpg
+  author: Jules Verne Times Two
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/0/08/East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  used for: east centre
+
+Parlamentsbyggnaden i Budapest södra kortsidan 21 juli 2023.jpg
+  author: David Castor (user:dcastor)
+  licence: CC0
+  https://upload.wikimedia.org/wikipedia/commons/9/9f/Parlamentsbyggnaden_i_Budapest_s%C3%B6dra_kortsidan_21_juli_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  used for: south

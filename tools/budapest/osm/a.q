@@ -1,0 +1,3 @@
+[out:json][timeout:180];
+(way["natural"="water"](47.472,19.022,47.522,19.088);relation["natural"="water"](47.472,19.022,47.522,19.088);way["leisure"~"^(park|garden)$"](47.472,19.022,47.522,19.088);relation["leisure"~"^(park|garden)$"](47.472,19.022,47.522,19.088);way["landuse"~"^(grass|forest)$"](47.472,19.022,47.522,19.088);way["natural"="wood"](47.472,19.022,47.522,19.088);relation["natural"="wood"](47.472,19.022,47.522,19.088);way["man_made"="bridge"](47.472,19.022,47.522,19.088);relation["man_made"="bridge"](47.472,19.022,47.522,19.088);node["natural"="tree"](47.472,19.022,47.522,19.088););
+out tags geom;

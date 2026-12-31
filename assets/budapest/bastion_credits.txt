@@ -1,0 +1,8 @@
+Stone on the Fisherman's Bastion model (data/skins/bastion.png): blocks cut from a photograph from Wikimedia Commons and laid in
+new courses. The shapes were measured on other photographs, which are not in the picture.
+
+Budapest Fisherman's Bastion Tower-20080321-RM-102159.jpg
+  author: Ermell
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/0/04/Budapest_Fisherman%27s_Bastion_Tower-20080321-RM-102159.jpg
+  used for: wall stone

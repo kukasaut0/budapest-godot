@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=4]
+
+[ext_resource type="Shader" path="res://assets/budapest/kit.gdshader" id="1_2f4ke"]
+[ext_resource type="Texture2D" path="res://assets/budapest/details.res" id="2_275va"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_2f4ke")
+shader_parameter/lamp_rect = Vector4(0, 0, 0, 0)
+shader_parameter/lamp_rect2 = Vector4(0, 0, 0, 0)
+shader_parameter/sheet = ExtResource("2_275va")
+shader_parameter/night = 0.0
+shader_parameter/shut = PackedVector4Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)

@@ -1,0 +1,116 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="budapest"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="viewport"
+window/stretch/aspect="expand"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+anti_aliasing/quality/msaa_3d=1
+anti_aliasing/quality/screen_space_aa=1
+
+[shader_globals]
+
+shadow_step={
+"type": "float",
+"value": 1000000.0
+}
+parked={
+"type": "vec4",
+"value": Vector4(1, 1, 1, 1)
+}
+cloud_map={
+"type": "sampler2D",
+"value": ""
+}
+cloud_rect={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+cloud_up={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+cloud_side={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+cloud_down={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+crown_map={
+"type": "sampler2D",
+"value": ""
+}
+crown_rect={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+crown_land={
+"type": "sampler2D",
+"value": ""
+}
+crown_far={
+"type": "sampler2D",
+"value": ""
+}
+crown_rect2={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+season={
+"type": "vec2",
+"value": Vector2(244, 0)
+}
+mist={
+"type": "vec4",
+"value": Vector4(0, 0, 60, 0)
+}
+mist_c={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}
+mist_sun={
+"type": "vec3",
+"value": Vector3(0, 0, 0)
+}
+mist_dir={
+"type": "vec3",
+"value": Vector3(0, 1, 0)
+}
+wet={
+"type": "float",
+"value": 0.0
+}
+mist_rect={
+"type": "vec4",
+"value": Vector4(0, 0, 1, 1)
+}
+mist_shore={
+"type": "sampler2D",
+"value": "res://assets/budapest/shore.res"
+}

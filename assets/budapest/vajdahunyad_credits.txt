@@ -1,0 +1,20 @@
+Photographs on the model of Vajdahunyad Castle (data/skins/vajdahunyad.png), from Wikimedia Commons: straightened, their colours matched.
+The combined picture carries the licence of its CC BY-SA parts.
+
+Entrance to Vajdahunyad Castle, Budapest.jpg
+  author: Slyronit
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/e/e4/Entrance_to_Vajdahunyad_Castle%2C_Budapest.jpg
+  used for: gate wall, rough stone
+
+Vajdahunyad Castle, Budapest 8.jpg
+  author: Slyronit
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/e/e0/Vajdahunyad_Castle%2C_Budapest_8.jpg
+  used for: porch of the chapel
+
+Vajdahunyad vára Budapest September 2013.jpg
+  author: Felix König
+  licence: CC BY 3.0
+  https://upload.wikimedia.org/wikipedia/commons/2/22/Vajdahunyad_v%C3%A1ra_Budapest_September_2013.jpg
+  used for: roof tiles (light evened out)

@@ -1,0 +1,744 @@
+{
+"car": {
+"c_passat": 336970,
+"c_a4": 125059,
+"c_bmw3": 183357,
+"c_logan": 94397,
+"c_kiri10": 115592,
+"c_kiri86": 30758,
+"c_scenic": 208918
+},
+"hatch": {
+"c_i30": 484728,
+"c_clio": 501308,
+"c_punto": 78234,
+"c_milano": 18196,
+"c_micra": 311804,
+"c_felicia": 206821,
+"c_trabant": 7303,
+"c_vitara": 147846,
+"c_duster": 29607,
+"c_tucson": 212276
+},
+"van": {
+"van": 0.34,
+"c_ducato": 0.32,
+"c_sprinter": 0.24,
+"c_lorry": 0.1
+},
+"models": [
+[
+"Opel Astra",
+200100.0,
+[
+"i30",
+"felicia"
+]
+],
+[
+"Suzuki Swift",
+176600.0,
+[
+"micra",
+"clio"
+]
+],
+[
+"Volkswagen Golf",
+143400.0,
+[
+"i30",
+"felicia"
+]
+],
+[
+"Ford Focus",
+129400.0,
+[
+"i30"
+]
+],
+[
+"Skoda Octavia",
+105200.0,
+[
+"passat",
+"a4"
+]
+],
+[
+"Volkswagen Passat",
+95600.0,
+[
+"passat"
+]
+],
+[
+"Opel Corsa",
+95300.0,
+[
+"clio",
+"punto"
+]
+],
+[
+"Toyota Corolla",
+81600.0,
+[
+"logan",
+"kiri10"
+]
+],
+[
+"Skoda Fabia",
+77000.0,
+[
+"clio"
+]
+],
+[
+"Suzuki Vitara",
+71500.0,
+[
+"vitara"
+]
+],
+[
+"Toyota Yaris",
+69500.0,
+[
+"clio",
+"micra"
+]
+],
+[
+"BMW 3",
+69000.0,
+[
+"bmw3"
+]
+],
+[
+"Renault Megane",
+60900.0,
+[
+"i30"
+]
+],
+[
+"Volkswagen Polo",
+60800.0,
+[
+"micra",
+"clio"
+]
+],
+[
+"Ford Mondeo",
+56000.0,
+[
+"passat",
+"kiri10"
+]
+],
+[
+"Ford Fiesta",
+52500.0,
+[
+"clio"
+]
+],
+[
+"Opel Zafira",
+52400.0,
+[
+"scenic"
+]
+],
+[
+"Audi A4",
+47900.0,
+[
+"a4"
+]
+],
+[
+"Kia Ceed",
+44500.0,
+[
+"i30"
+]
+],
+[
+"Renault Clio",
+44100.0,
+[
+"clio"
+]
+],
+[
+"Honda Civic",
+43400.0,
+[
+"i30",
+"kiri86"
+]
+],
+[
+"Opel Vectra",
+42900.0,
+[
+"passat"
+]
+],
+[
+"Mercedes C",
+38500.0,
+[
+"bmw3"
+]
+],
+[
+"Suzuki S-Cross",
+37800.0,
+[
+"vitara"
+]
+],
+[
+"Fiat Punto",
+36400.0,
+[
+"punto",
+"milano"
+]
+],
+[
+"BMW 5",
+36100.0,
+[
+"bmw3"
+]
+],
+[
+"Toyota Avensis",
+33300.0,
+[
+"passat"
+]
+],
+[
+"Toyota Auris",
+33300.0,
+[
+"i30"
+]
+],
+[
+"Mercedes E",
+30500.0,
+[
+"bmw3"
+]
+],
+[
+"Dacia Duster",
+29600.0,
+[
+"duster"
+]
+],
+[
+"Suzuki SX4",
+29400.0,
+[
+"vitara"
+]
+],
+[
+"Suzuki Wagon R",
+29400.0,
+[
+"micra"
+]
+],
+[
+"Audi A6",
+29300.0,
+[
+"a4",
+"passat"
+]
+],
+[
+"Opel Meriva",
+28600.0,
+[
+"scenic"
+]
+],
+[
+"Ford C-Max",
+28000.0,
+[
+"scenic"
+]
+],
+[
+"Audi A3",
+27800.0,
+[
+"i30"
+]
+],
+[
+"Peugeot 206",
+27300.0,
+[
+"clio"
+]
+],
+[
+"Volkswagen Touran",
+26100.0,
+[
+"scenic"
+]
+],
+[
+"Volkswagen Tiguan",
+26100.0,
+[
+"tucson"
+]
+],
+[
+"Nissan Qashqai",
+25300.0,
+[
+"tucson"
+]
+],
+[
+"Suzuki Ignis",
+25200.0,
+[
+"micra"
+]
+],
+[
+"Seat Ibiza",
+24800.0,
+[
+"punto",
+"clio"
+]
+],
+[
+"Seat Leon",
+24000.0,
+[
+"i30"
+]
+],
+[
+"Mazda 3",
+23900.0,
+[
+"i30"
+]
+],
+[
+"Opel Insignia",
+23800.0,
+[
+"kiri10"
+]
+],
+[
+"Skoda Superb",
+23100.0,
+[
+"passat"
+]
+],
+[
+"Renault Thalia",
+23100.0,
+[
+"logan"
+]
+],
+[
+"Renault Scenic",
+23100.0,
+[
+"scenic"
+]
+],
+[
+"Mazda 6",
+23000.0,
+[
+"kiri10"
+]
+],
+[
+"Honda CR-V",
+21700.0,
+[
+"tucson"
+]
+],
+[
+"Peugeot 307",
+21500.0,
+[
+"i30"
+]
+],
+[
+"Toyota RAV4",
+21200.0,
+[
+"tucson"
+]
+],
+[
+"Kia Sportage",
+21000.0,
+[
+"tucson"
+]
+],
+[
+"Ford Kuga",
+21000.0,
+[
+"tucson"
+]
+],
+[
+"Hyundai i30",
+20500.0,
+[
+"i30"
+]
+],
+[
+"Dacia Logan",
+19500.0,
+[
+"logan"
+]
+],
+[
+"Toyota C-HR",
+18100.0,
+[
+"tucson"
+]
+],
+[
+"BMW 1",
+18100.0,
+[
+"i30"
+]
+],
+[
+"Mercedes A",
+17700.0,
+[
+"i30"
+]
+],
+[
+"Hyundai Tucson",
+17500.0,
+[
+"tucson"
+]
+],
+[
+"Peugeot 308",
+17200.0,
+[
+"i30"
+]
+],
+[
+"Citroen C3",
+17200.0,
+[
+"micra"
+]
+],
+[
+"Peugeot 207",
+15800.0,
+[
+"clio"
+]
+],
+[
+"Volkswagen Sharan",
+15200.0,
+[
+"scenic"
+]
+],
+[
+"Nissan Micra",
+15000.0,
+[
+"micra"
+]
+],
+[
+"Nissan Almera",
+15000.0,
+[
+"felicia"
+]
+],
+[
+"Dacia Sandero",
+14800.0,
+[
+"clio"
+]
+],
+[
+"Honda Jazz",
+14500.0,
+[
+"clio"
+]
+],
+[
+"Hyundai i20",
+14400.0,
+[
+"clio"
+]
+],
+[
+"Citroen C4",
+14100.0,
+[
+"i30"
+]
+],
+[
+"Ford Fusion",
+14000.0,
+[
+"clio"
+]
+],
+[
+"Fiat Panda",
+13600.0,
+[
+"micra"
+]
+],
+[
+"Kia Rio",
+13600.0,
+[
+"clio"
+]
+],
+[
+"Daewoo Matiz",
+13400.0,
+[
+"micra"
+]
+],
+[
+"Hyundai Getz",
+13400.0,
+[
+"micra"
+]
+],
+[
+"Citroen C5",
+13100.0,
+[
+"passat"
+]
+],
+[
+"Mercedes B",
+12800.0,
+[
+"scenic"
+]
+],
+[
+"Renault Laguna",
+12600.0,
+[
+"passat"
+]
+],
+[
+"Ford Galaxy",
+12200.0,
+[
+"scenic"
+]
+],
+[
+"Toyota Aygo",
+12100.0,
+[
+"micra"
+]
+],
+[
+"BMW X5",
+11500.0,
+[
+"tucson"
+]
+],
+[
+"Citroen Xsara",
+11100.0,
+[
+"felicia"
+]
+],
+[
+"Citroen Berlingo",
+11100.0,
+[
+"van"
+]
+],
+[
+"Chevrolet Aveo",
+11000.0,
+[
+"logan"
+]
+],
+[
+"Volkswagen Bora",
+10900.0,
+[
+"passat"
+]
+],
+[
+"Volkswagen Caddy",
+10900.0,
+[
+"van"
+]
+],
+[
+"Mazda CX-5",
+10600.0,
+[
+"tucson"
+]
+],
+[
+"Ford S-Max",
+10500.0,
+[
+"scenic"
+]
+],
+[
+"Honda Accord",
+10300.0,
+[
+"passat"
+]
+],
+[
+"Volvo V70",
+9900.0,
+[
+"a4"
+]
+],
+[
+"Kia Picanto",
+9900.0,
+[
+"micra"
+]
+],
+[
+"BMW X3",
+9900.0,
+[
+"tucson"
+]
+],
+[
+"Volvo S40",
+9200.0,
+[
+"bmw3"
+]
+],
+[
+"Fiat 500",
+9100.0,
+[
+"micra"
+]
+],
+[
+"Lada 2107",
+9100.0,
+[
+"kiri86"
+]
+],
+[
+"Toyota Yaris Cross",
+9100.0,
+[
+"vitara"
+]
+],
+[
+"Skoda Felicia",
+9000.0,
+[
+"felicia"
+]
+],
+[
+"Volvo XC60",
+8500.0,
+[
+"tucson"
+]
+],
+[
+"Renault Kangoo",
+8400.0,
+[
+"van"
+]
+],
+[
+"Trabant 601",
+7300.0,
+[
+"trabant"
+]
+]
+]
+}

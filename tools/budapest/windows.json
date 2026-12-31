@@ -1,0 +1,6 @@
+[
+	{"name": "hill", "place": "Kissvábhegy", "by": "kissvab.py"},
+	{"name": "sas", "place": "Sas-hegy", "by": "sashegy.py"},
+	{"name": "norma", "place": "Normafa", "by": "svabhegy.py"},
+	{"name": "orom", "place": "Ördög-orom", "by": "orom.py", "dolomite": 1.0}
+]

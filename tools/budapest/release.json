@@ -1,0 +1,24 @@
+{
+ "files": {
+  "osm-snapshot.tar.xz": {
+   "to": ".",
+   "licence": "ODbL, (c) OpenStreetMap contributors",
+   "sha256": "585ff32dcab33c559a40530efc1c7e0b3f22fb43f28a89feb41e6a8725954b2c"
+  },
+  "trees.tar.xz": {
+   "to": "city",
+   "licence": "CC BY 4.0, Meta and World Resources Institute",
+   "sha256": "079f539a5f68e3c5a63e69df15fd352b33d286264602e84564394b35acfc700f"
+  },
+  "satellite.tar.xz": {
+   "to": "city/osm",
+   "licence": "ODbL; contains modified Copernicus Sentinel data 2024-2026",
+   "sha256": "f62e191d56785717afa47c211955bc6993e501ee1bd9f8c59eae57b87556a1ee"
+  }
+ },
+ "known": {
+  "18": "7b44e390c85883b602e7f31fb76b5b4daa706d7d250bc195ff5e0dc9c6073801",
+  "19": "721c200cbe71cb23e8b6769361bb53ef4674a4bb622b60c813c4c0ec277390d7",
+  "hdr": "30ff6bb1eec58c11b52254e89b5dc39aaf756dd332c9a14a4976d68f23feaa71"
+ }
+}

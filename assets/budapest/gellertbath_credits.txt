@@ -1,0 +1,12 @@
+Photographs on the model of the Gellért Baths and Hotel (data/skins/gellertbath.png), from Wikimedia Commons: straightened, their colours matched.
+The picture made from them carries the same licence (CC BY-SA 3.0).
+
+Budapest Gellértbad 2.JPG
+  author: Zairon
+  licence: CC BY-SA 3.0
+  https://upload.wikimedia.org/wikipedia/commons/7/7a/Budapest_Gell%C3%A9rtbad_2.JPG
+
+Entrance Gellért baths Budapest.jpg
+  author: Yelkrokoyade
+  licence: CC BY-SA 3.0
+  https://upload.wikimedia.org/wikipedia/commons/8/82/Entrance_Gell%C3%A9rt_baths_Budapest.jpg

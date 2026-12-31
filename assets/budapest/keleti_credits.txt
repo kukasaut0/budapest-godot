@@ -1,0 +1,12 @@
+Photographs on the model of Keleti station (data/skins/keleti.png), from Wikimedia Commons: straightened, their colours matched, the crane, lamps and bushes covered.
+The picture made from them carries the licences of its parts.
+
+Keleti pályaudvar részletek66.jpg
+  author: 12akd
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/2/25/Keleti_p%C3%A1lyaudvar_r%C3%A9szletek66.jpg
+
+Budapest Keleti Railway Station - 02 (9029021414).jpg
+  author: Andrew Nash from Vienna, Austria
+  licence: CC BY-SA 2.0
+  https://upload.wikimedia.org/wikipedia/commons/3/37/Budapest_Keleti_Railway_Station_-_02_%289029021414%29.jpg

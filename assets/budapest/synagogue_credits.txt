@@ -1,0 +1,14 @@
+Photographs on the model of the Great Synagogue (data/skins/synagogue.png), from Wikimedia Commons: straightened, their colours matched, a tree,
+lamps and a poster removed. The combined picture carries the licence of its CC BY-SA parts.
+
+Budapest Wielka Synagoga 1.jpg
+  author: Andrzej Otrębski
+  licence: CC BY-SA 3.0
+  https://upload.wikimedia.org/wikipedia/commons/7/74/Budapest_Wielka_Synagoga_1.jpg
+  used for: front between the towers, brick
+
+Budapest Große Synagoge Fassade 5.JPG
+  author: Zairon
+  licence: CC BY-SA 3.0
+  https://upload.wikimedia.org/wikipedia/commons/5/50/Budapest_Gro%C3%9Fe_Synagoge_Fassade_5.JPG
+  used for: towers

@@ -1,0 +1,14 @@
+Photographs on the model of the Great Market Hall (data/skins/market.png), from Wikimedia Commons: straightened, their colours matched, passers-by and lamp posts covered.
+The combined picture carries the licence of its CC BY-SA parts.
+
+20211009 Great Market Hall Budapest-0469.jpg
+  author: Balon Greyjoy
+  licence: CC0
+  https://upload.wikimedia.org/wikipedia/commons/d/d5/20211009_Great_Market_Hall_Budapest-0469.jpg
+  used for: great gable, wings, front of the towers, glazed tiles
+
+Budapest - Great Market Hall (Nagyvásárcsarnok).jpg
+  author: P. Hughes
+  licence: CC BY 4.0
+  https://upload.wikimedia.org/wikipedia/commons/a/a6/Budapest_-_Great_Market_Hall_%28Nagyv%C3%A1s%C3%A1rcsarnok%29.jpg
+  used for: side of the towers, bays of the side, brick

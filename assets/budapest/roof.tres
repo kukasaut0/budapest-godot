@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/budapest/roof.gdshader" id="1_gy2fc"]
+[ext_resource type="Texture2D" path="res://assets/budapest/noise.res" id="2_1rix3"]
+[ext_resource type="Texture2DArray" path="res://assets/budapest/surf_a.res" id="3_twivq"]
+[ext_resource type="Texture2DArray" path="res://assets/budapest/surf_n.res" id="4_ea8i4"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_gy2fc")
+shader_parameter/lamp_rect = Vector4(0, 0, 0, 0)
+shader_parameter/lamp_rect2 = Vector4(0, 0, 0, 0)
+shader_parameter/surf_a = ExtResource("3_twivq")
+shader_parameter/surf_n = ExtResource("4_ea8i4")
+shader_parameter/noise_tex = ExtResource("2_1rix3")

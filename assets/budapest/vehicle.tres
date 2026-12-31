@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/budapest/vehicle.gdshader" id="1_tltu7"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_tltu7")
+shader_parameter/lamp_rect = Vector4(0, 0, 0, 0)
+shader_parameter/lamp_rect2 = Vector4(0, 0, 0, 0)
+shader_parameter/moving = false
+shader_parameter/blend = 1.0
+shader_parameter/night = 0.0
+shader_parameter/paints = PackedColorArray(0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1)
+shader_parameter/near_eye = Vector4(0, 0, 0, -1)
+shader_parameter/full = false
+shader_parameter/near = false
+shader_parameter/first_map = 0.0

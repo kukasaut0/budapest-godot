@@ -1,0 +1,486 @@
+{
+ "agrar": {
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/F%C3%B6ldm%C5%B1vel%C3%A9s%C3%BCgyi_Miniszt%C3%A9rium_-_2015.03.18_%281%29.JPG",
+   "title": "Földművelésügyi Minisztérium - 2015.03.18 (1).JPG",
+   "author": "Derzsi Elekes Andor",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "7df8cebd836ab56413f4ad7fe917f0f053690c8842ba1e2788927403a0ea8e87"
+  }
+ },
+ "applied": {
+  "side.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Budapest_-_Iparm%C5%B1v%C3%A9szeti_M%C3%BAzeum_%2838483596521%29.jpg",
+   "title": "Budapest - Iparművészeti Múzeum (38483596521).jpg",
+   "author": "Fred Romero from Paris, France",
+   "licence": "CC BY 2.0",
+   "sha256": "d98f8b0261fae344024d06d5a2fc3696a10f9c6aeff5fe69cc7fb8c0b22114ac"
+  },
+  "tower.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Budapest_-_Iparm%C5%B1v%C3%A9szeti_M%C3%BAzeum_%2838452029782%29.jpg",
+   "title": "Budapest - Iparművészeti Múzeum (38452029782).jpg",
+   "author": "Fred Romero from Paris, France",
+   "licence": "CC BY 2.0",
+   "sha256": "453128cd3c817e5ab8f77cb413f7fb6208ffd3aeda1af6680f1978f15597c510"
+  },
+  "wing.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Budapest_Ungarisches_Museum_f%C3%BCr_Kunstgewerbe_Dach.JPG",
+   "title": "Budapest Ungarisches Museum für Kunstgewerbe Dach.JPG",
+   "author": "Zairon",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "5ebaa45c2581096a0f24228d607e0e24188c89858385ee3d7d4c056b58738120"
+  }
+ },
+ "basilica": {
+  "front5.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Budapest%2C_St._Stephen%27s_Basilica_C16.jpg",
+   "title": "Budapest, St. Stephen's Basilica C16.jpg",
+   "author": "Adam Kliczek, http://memoriesstay.co",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "fac8937596420d492c0db6d7efb50b13b82ac3649cb6011aa993b20505c95bd2"
+  }
+ },
+ "bastion": {
+  "tower.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Budapest_Fisherman%27s_Bastion_Tower-20080321-RM-102159.jpg",
+   "title": "Budapest Fisherman's Bastion Tower-20080321-RM-102159.jpg",
+   "author": "Ermell",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "cd922b4d49a7715c79ef254112c25f5a28f7ca3e8ac1822bfca89aa5ddbd52cb"
+  }
+ },
+ "belvarosi": {
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Inner_City_Parish_Church%2C_Budapest%2C_Hungr%C3%ADa_-_panoramio_%2846%29.jpg",
+   "title": "Inner City Parish Church, Budapest, Hungría - panoramio (46).jpg",
+   "author": "Nelson Pérez",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "02141797ae59a27533e7ac98e9ea0fe7709ab9a0e016accef8c35502b8e5f5da"
+  },
+  "high.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Inner_City_Parish_Church_%28Budapest%29.jpg",
+   "title": "Inner City Parish Church (Budapest).jpg",
+   "author": "Yair-haklai",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "c94c0260861dfaebfc0e774319a7fb84685ea1f70a5cdf559475cd1602965b16"
+  }
+ },
+ "fine": {
+  "portico.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Sz%C3%A9pm%C5%B1v%C3%A9szeti_M%C3%BAzeum_1.JPG",
+   "title": "Szépművészeti Múzeum 1.JPG",
+   "author": "V.Mariann",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "f10a5021a8d6545fb58c8006d522e527924b47376a0fe41b36d9612f9d737eea"
+  },
+  "street.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Budapest%2C_Sz%C3%A9pm%C5%B1v%C3%A9szeti_M%C3%BAzeum%2C_72-es_trolibusz.jpg",
+   "title": "Budapest, Szépművészeti Múzeum, 72-es trolibusz.jpg",
+   "author": "Christo",
+   "licence": "CC0",
+   "sha256": "897be44a1d49689118b1fa0c39cfebaa8fcfd5fc6b01a399d5793a26259c9ccc"
+  }
+ },
+ "gellertbath": {
+  "baths.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Entrance_Gell%C3%A9rt_baths_Budapest.jpg",
+   "title": "Entrance Gellért baths Budapest.jpg",
+   "author": "Yelkrokoyade",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "75f9df9479f361db368149ebf2779906c8a7dc2473f937673ba3e3bcae45e9a6"
+  },
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Budapest_Gell%C3%A9rtbad_2.JPG",
+   "title": "Budapest Gellértbad 2.JPG",
+   "author": "Zairon",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "7b2c02fe4c8fa9d1d7f2047966d5fbcbde72da1ab1ce1b51dfe56a8492de00eb"
+  }
+ },
+ "gresham": {
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Budapest%2C_Gresham-palota%2C_27.jpg",
+   "title": "Budapest, Gresham-palota, 27.jpg",
+   "author": "Christo",
+   "licence": "CC0",
+   "sha256": "1d2dfb7ce6c19ec2994475095a174235e7001db664ae4bdd2999d4c535b4f6b2"
+  }
+ },
+ "justice": {
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Kossuth_Square_12%2C_facade%2C_2015-05-12_Budapest_-_panoramio_%2845%29.jpg",
+   "title": "Kossuth Square 12, facade, 2015-05-12 Budapest - panoramio (45).jpg",
+   "author": "Nikolai Karaneschev",
+   "licence": "CC BY 3.0",
+   "sha256": "c6da45ad9bff7395152a72cda598bc7569d4f97579eb1ece1d90f674f13cc540"
+  }
+ },
+ "keleti": {
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Budapest_Keleti_Railway_Station_-_02_%289029021414%29.jpg",
+   "title": "Budapest Keleti Railway Station - 02 (9029021414).jpg",
+   "author": "Andrew Nash from Vienna, Austria",
+   "licence": "CC BY-SA 2.0",
+   "sha256": "38aecee07acc943e9b3592cb10e9fef351e90e71457f9e39f47e60b4a797fef2"
+  },
+  "wing.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Keleti_p%C3%A1lyaudvar_r%C3%A9szletek66.jpg",
+   "title": "Keleti pályaudvar részletek66.jpg",
+   "author": "12akd",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "e94b3c69d69abad0104a9b6fdbff41677f3f95c8a75f3c02ac74afa67948775e"
+  }
+ },
+ "klotild": {
+  "far.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Budapest_Klotild.jpg",
+   "title": "Budapest Klotild.jpg",
+   "author": "Andrzej Otrębski",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "096d2ec7cbf3bd6ac8fcfd08f40f13d09714dff958e5dbe0db8b5cfd55f4ba01"
+  }
+ },
+ "market": {
+  "corner.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Budapest_-_Great_Market_Hall_%28Nagyv%C3%A1s%C3%A1rcsarnok%29.jpg",
+   "title": "Budapest - Great Market Hall (Nagyvásárcsarnok).jpg",
+   "author": "P. Hughes",
+   "licence": "CC BY 4.0",
+   "sha256": "4357e1867d70083b5b3015b14415fa9aa134bedff5cdb8ce2b654783eb1d07c2"
+  },
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/20211009_Great_Market_Hall_Budapest-0469.jpg",
+   "title": "20211009 Great Market Hall Budapest-0469.jpg",
+   "author": "Balon Greyjoy",
+   "licence": "CC0",
+   "sha256": "e73aac0770ff9425022ea2c5197573893892ec6dcea4ff1ef4b34071f6285261"
+  }
+ },
+ "matthias": {
+  "southwest.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Hungary-02195_-_Matthias_Church_%2832458227992%29.jpg",
+   "title": "Hungary-02195 - Matthias Church (32458227992).jpg",
+   "author": "Dennis G. Jarvis",
+   "licence": "CC BY-SA 2.0",
+   "sha256": "e35ed74b0000db0018751b301c77fb835a35202cceff647a3f217ef88c15c9f5"
+  },
+  "west.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Matthias_Church%2C_Budapest%2C_2017.jpg",
+   "title": "Matthias Church, Budapest, 2017.jpg",
+   "author": "Stefan Schäfer, Lich",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "3d0b9a2f0b0df2a3c0aa694b1b7e194e2753d2608ed1d87217f8079e797b343a"
+  }
+ },
+ "mnb": {
+  "frieze.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Budapest_-_Magyar_Nemzeti_Bank_%2838450332912%29.jpg",
+   "title": "Budapest - Magyar Nemzeti Bank (38450332912).jpg",
+   "author": "Fred Romero from Paris, France",
+   "licence": "CC BY 2.0",
+   "sha256": "4b4ac4dc1fc60ea69c972687a36f13a2e3d05af4a338c3f6dc5a97842e90f0f8"
+  },
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Magyar_Nemzeti_Bank_%C3%A9p%C3%BClet%C3%A9nek_nyugati_homlokzata._-_2009%2C_Budapest.jpg",
+   "title": "Magyar Nemzeti Bank épületének nyugati homlokzata. - 2009, Budapest.jpg",
+   "author": "Egrian",
+   "licence": "Public domain",
+   "sha256": "f8b8ac6a46c4f6b75b82c8d50a264138388d737cc616d50d62c2a3c9cb49c800"
+  }
+ },
+ "mta": {
+  "far.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Hungarian_Academy_of_Sciences_IMG_1057.jpg",
+   "title": "Hungarian Academy of Sciences IMG 1057.jpg",
+   "author": "Bjoertvedt",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "a8f31644630288a26b78a2d522b989dc97e3a05d1de6917bde69256c5433413e"
+  },
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Main_Building_of_the_Hungarian_Academy_of_Sciences%2C_south_facade%2C_2009_BudapestDSCN3473.jpg",
+   "title": "Main Building of the Hungarian Academy of Sciences, south facade, 2009 BudapestDSCN3473.jpg",
+   "author": "Yoav Dothan",
+   "licence": "Public domain",
+   "sha256": "178dda7f8ebf945528f42bfd55d2e9c1b19eae9145f6078fecd5668d04b7f754"
+  }
+ },
+ "mucsarnok": {
+  "hdr.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/M%C5%B1csarnok_m%C3%A1sk%C3%A9pp.jpg",
+   "title": "Műcsarnok másképp.jpg",
+   "author": "Bence Sagi",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "210aa8d5eb06053285f3f0f5eabd7a620e37b2fa64ba8d23f6b1e4db259a0d5d"
+  }
+ },
+ "natmuseum": {
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Budapest%2C_the_Hungarian_National_Museum%2C_photo_2.jpg",
+   "title": "Budapest, the Hungarian National Museum, photo 2.jpg",
+   "author": "Dguendel",
+   "licence": "CC BY 4.0",
+   "sha256": "bc55e67a39e2d01e711af35f41982b953fc73425059e9c4a3dfa28d31adf51a9"
+  },
+  "front2.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Magyar_Nemzeti_M%C3%BAzeum_f%C5%91homlokzat_2015.JPG",
+   "title": "Magyar Nemzeti Múzeum főhomlokzat 2015.JPG",
+   "author": "Hujber Tünde",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "06d2e1e074a633a5c47c95cae46ff7ce6d1361f4dfe80400e34efedd297e14fc"
+  }
+ },
+ "neprajz": {
+  "end.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Budapest%2C_N%C3%A9prajzi_M%C3%BAzeum_2022_01.jpg",
+   "title": "Budapest, Néprajzi Múzeum 2022 01.jpg",
+   "author": "Pasztilla aka Attila Terbócs",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "01cb3f82f7a20d01a451cd6b375f326e6ade4381900d69b0c28306ac4365914a"
+  }
+ },
+ "newyork": {
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/New_York_palota_2023_%C3%A1prilis%C3%A1ban11.jpg",
+   "title": "New York palota 2023 áprilisában11.jpg",
+   "author": "12akd",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "55f12a49dba9007700c050d379ff253341ef395a7ca10454800536809c2ec3ec"
+  },
+  "right.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/New_York_palota_2023_%C3%A1prilis%C3%A1ban16.jpg",
+   "title": "New York palota 2023 áprilisában16.jpg",
+   "author": "12akd",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "9633348a140294e963234d93baa3f197dcddf0ea564bdd6b745c93a0d0c2793e"
+  }
+ },
+ "opera": {
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Hungarian_State_Opera_House_in_Budapest.jpg",
+   "title": "Hungarian State Opera House in Budapest.jpg",
+   "author": "Jeremy Oakley",
+   "licence": "CC BY 2.0",
+   "sha256": "c269253141ca6611c18542d23dc569c3dd0ff64eb865fabb62858f0731e93a11"
+  }
+ },
+ "palace": {
+  "dome.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Budav%C3%A1ri_Palota_k%C3%A9p_5.JPG",
+   "title": "Budavári Palota kép 5.JPG",
+   "author": "Thinkindie",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "8f645a5538d743b23a7cdff636e3e5f4030cbe25cdbaf0ca2c86c37d65442e4c"
+  },
+  "front2.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Buda_Castle%2C_Budapest.jpg",
+   "title": "Buda Castle, Budapest.jpg",
+   "author": "Michal Klajban",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "177d328f2d1e54892856c4de43a70d5ca597ace7476ffa05076e5ffebafe247a"
+  }
+ },
+ "parisi": {
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/P%C3%A1rizsi_udvar_on_Ferenciek_tere_Budapest_2026.JPG",
+   "title": "Párizsi udvar on Ferenciek tere Budapest 2026.JPG",
+   "author": "Mike is Michi",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "a69236b4cb3dcec05e5d86ed9f634c7c58f5009fb89b8cd3b760127bf263ff9b"
+  },
+  "side.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Budapest_-_Parisi_Udvar.jpg",
+   "title": "Budapest - Parisi Udvar.jpg",
+   "author": "Bultro",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "ac880ff38e330042773fce8bf001db3ca38646878704ce07a6801385bcecf8a1"
+  }
+ },
+ "parliament": {
+  "danube.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Parlament_%28Budapest%2C_HU%29.JPG",
+   "title": "Parlament (Budapest, HU).JPG",
+   "author": "HoremWeb",
+   "licence": "Public domain",
+   "sha256": "ff53f0fce2319415d6ae889825893099d551e6be6b77a4e92ce61dee6be8160d"
+  },
+  "east.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/East_fa%C3%A7ade_of_the_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_during_the_changing_of_the_guards.jpg",
+   "title": "East façade of the Hungarian Parliament Building (Országház) during the changing of the guards.jpg",
+   "author": "Jules Verne Times Two",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "78dbf75cc1cc63ed4d2a17d592dea9c084689cee5ddacee57b6055f90757ed35"
+  },
+  "east_centre.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg",
+   "title": "East façade of Hungarian Parliament Building (Országház) at twilight (composite image).jpg",
+   "author": "Jules Verne Times Two",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "e2194c3b4cdaa26115f9c2b7d4ded3b23192397178d9f32cf96391a8b1bc2bfc"
+  },
+  "south.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Parlamentsbyggnaden_i_Budapest_s%C3%B6dra_kortsidan_21_juli_2023.jpg",
+   "title": "Parlamentsbyggnaden i Budapest södra kortsidan 21 juli 2023.jpg",
+   "author": "David Castor (user:dcastor)",
+   "licence": "CC0",
+   "sha256": "fd8eece7e3618eb4d1373396ebe0ebcf9c1ae3981f4fbe5e22470691ef32acb9"
+  }
+ },
+ "rumbach": {
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/RumbachFotoThalerTamas10.jpg",
+   "title": "RumbachFotoThalerTamas10.jpg",
+   "author": "Thaler Tamas",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "53492e9e83af93196f61e416a3b93c19fc108174f1598bc54a70dd822317be88"
+  }
+ },
+ "synagogue": {
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Budapest_Wielka_Synagoga_1.jpg",
+   "title": "Budapest Wielka Synagoga 1.jpg",
+   "author": "Andrzej Otrębski",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "de3f858aeefde14ffccc0c4d49e29858f23b0562608a3527c6fce1786e3d3b00"
+  },
+  "west.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Budapest_Gro%C3%9Fe_Synagoge_Fassade_5.JPG",
+   "title": "Budapest Große Synagoge Fassade 5.JPG",
+   "author": "Zairon",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "8effb3baaa2f3c128990408c50e8924b697efda4c5a950da6dab32b4508016a2"
+  }
+ },
+ "szechenyi": {
+  "a12.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Sz%C3%A9chenyi_thermal_bath%2C_central_hall_dome%2C_2013_Budapest_%28365%29_%2813227908964%29.jpg",
+   "title": "Széchenyi thermal bath, central hall dome, 2013 Budapest (365) (13227908964).jpg",
+   "author": "xorge",
+   "licence": "CC BY-SA 2.0",
+   "sha256": "35afb2cd626d3d54015822ba6b9f735d095260a3d0ee2df90c131bed60fe8add"
+  },
+  "a25.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Sz%C3%A9chenyi_Thermal_Bath_-_panoramio_%283%29.jpg",
+   "title": "Széchenyi Thermal Bath - panoramio (3).jpg",
+   "author": "Mister No",
+   "licence": "CC BY 3.0",
+   "sha256": "be4219d3cef5544cb773de93f5acbec04f64ee4137785bbcc0cef549ddb7c735"
+  },
+  "court.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Sz%C3%A9chenyi_thermal_bath%2C_pool%2C_Budapest_12_55_53_211000.jpg",
+   "title": "Széchenyi thermal bath, pool, Budapest 12 55 53 211000.jpg",
+   "author": "Robot8A",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "f4a85af48def38dc988ad1520080277df3dd2fa0701b22f5c19cc73cdb439f8c"
+  },
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sz%C3%A9chenyi_thermal_bath%2C_central_hall%2C_2013_Budapest_%28366%29_%2813227903164%29.jpg",
+   "title": "Széchenyi thermal bath, central hall, 2013 Budapest (366) (13227903164).jpg",
+   "author": "xorge",
+   "licence": "CC BY-SA 2.0",
+   "sha256": "6e7eb094a61b024e4747cec7c85d51e21dc8032ca3007428de617b61f089eaad"
+  },
+  "left.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Sz%C3%A9chenyi_thermal_bath%2C_Budapest_3.jpg",
+   "title": "Széchenyi thermal bath, Budapest 3.jpg",
+   "author": "Slyronit",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "db8cc6d3223ff0e8bd31ffe193d6dbd3ddb58a9f6b97c23218b0c3931c47af78"
+  },
+  "pav.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Sz%C3%A9chenyi_thermal_bath%2C_Budape%C5%A1%C5%A5_0123.jpg",
+   "title": "Széchenyi thermal bath, Budapešť 0123.jpg",
+   "author": "Dezidor",
+   "licence": "CC BY 3.0",
+   "sha256": "c877d21bf5d7ae08f1422e7cae3037347fc36605e0f828030a58d0dbaddbde5c"
+  },
+  "rot.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Sz%C3%A9chenyi_thermal_bath%2C_Budapest_2.jpg",
+   "title": "Széchenyi thermal bath, Budapest 2.jpg",
+   "author": "Slyronit",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "81f944388073ab78f79745b3ebe73507d95ad4e8e0e47f7ce6c3394948936d71"
+  },
+  "terrace.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Budapest_Sz%C3%A9chenyi_Baths_R01.jpg",
+   "title": "Budapest Széchenyi Baths R01.jpg",
+   "author": "Marc Ryckaert (MJJR)",
+   "licence": "CC BY 3.0",
+   "sha256": "19ad2de3eafce8d38864e0ebb73fd062aa327400000d3a35f8913b3cb489a3b4"
+  }
+ },
+ "termini_nyugati": {
+  "pav.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Nyugati_Railway_Station_facade_Budapest_2026.JPG",
+   "title": "Nyugati Railway Station facade Budapest 2026.JPG",
+   "author": "Mike is Michi",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "0b7db9a799a9dec722243f0f709c7b3c6b093dcbaf7c7b99b550f47409e348cd"
+  }
+ },
+ "terror": {
+  "corner.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/House_of_Terror%2C_Budapest.jpg",
+   "title": "House of Terror, Budapest.jpg",
+   "author": "Slyronit",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "0c77ffdbd35903c6c2a6619dabf3a621def49f339021dc2114fc5f89cec7995a"
+  }
+ },
+ "vajdahunyad": {
+  "chapel.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Vajdahunyad_Castle%2C_Budapest_8.jpg",
+   "title": "Vajdahunyad Castle, Budapest 8.jpg",
+   "author": "Slyronit",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "1a91ea0f090364b3f300ec11a30d64ee3bfd88aa664e7784b46164d724bda977"
+  },
+  "gate.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Entrance_to_Vajdahunyad_Castle%2C_Budapest.jpg",
+   "title": "Entrance to Vajdahunyad Castle, Budapest.jpg",
+   "author": "Slyronit",
+   "licence": "CC BY-SA 4.0",
+   "sha256": "4135560a28bd842e6bdcd84a5996a8c5461ad4741fc1de5c3431f06fa39be5ba"
+  },
+  "lake.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Vajdahunyad_v%C3%A1ra_Budapest_September_2013.jpg",
+   "title": "Vajdahunyad vára Budapest September 2013.jpg",
+   "author": "Felix König",
+   "licence": "CC BY 3.0",
+   "sha256": "8bb578c4c41fc8544bdb5a370f37956d211c0fa4942a9de07c6163eb9d8645f1"
+  }
+ },
+ "varkert": {
+  "pav.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/V%C3%A1rkert_Baz%C3%A1r%2C_L%C3%A9pcs%C5%91pavilon%2C_2017_Budapest.jpg",
+   "title": "Várkert Bazár, Lépcsőpavilon, 2017 Budapest.jpg",
+   "author": "Globetrotter19",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "297120a523d41611f1efb3f8985b3216c1d9f1a21e0e9dc63eb216e7ca31c278"
+  }
+ },
+ "vigado": {
+  "eve.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Vigado_of_Pest_2014.jpg",
+   "title": "Vigado of Pest 2014.jpg",
+   "author": "Perituss",
+   "licence": "CC0",
+   "sha256": "c2340efb7a42332da941eb44ea3590604cb177890c4a1af6421fdd000ed92956"
+  },
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Pesti_Vigad%C3%B3_Budapest.jpg",
+   "title": "Pesti Vigadó Budapest.jpg",
+   "author": "Yelkrokoyade",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "76dc3a50345bebf60ef0955e09e474ffdf2d22e858a63a53d40561258516e07c"
+  }
+ },
+ "zene": {
+  "front.jpg": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Liszt_Ferenc_Zenem%C5%B1v%C3%A9szeti_Egyetem_2013-ban_fel%C3%BAj%C3%ADtott_homlokzata.JPG",
+   "title": "Liszt Ferenc Zeneművészeti Egyetem 2013-ban felújított homlokzata.JPG",
+   "author": "Thaler",
+   "licence": "CC BY-SA 3.0",
+   "sha256": "4da801a625d4d62df8a14d5f3a78aaee2b6870bf02a08bf370411258729d82aa"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/budapest/hill.gdshader" id="1_v1jc2"]
+[ext_resource type="Texture2D" path="res://assets/budapest/sas.res" id="2_241n7"]
+[ext_resource type="Texture2D" path="res://assets/budapest/noise.res" id="3_g8chk"]
+[ext_resource type="Texture2DArray" path="res://assets/budapest/surf_a.res" id="4_xmu6t"]
+[ext_resource type="Texture2DArray" path="res://assets/budapest/surf_n.res" id="5_vb44d"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_v1jc2")
+shader_parameter/lamp_rect = Vector4(0, 0, 0, 0)
+shader_parameter/lamp_rect2 = Vector4(0, 0, 0, 0)
+shader_parameter/surf_a = ExtResource("4_xmu6t")
+shader_parameter/surf_n = ExtResource("5_vb44d")
+shader_parameter/noise_tex = ExtResource("3_g8chk")
+shader_parameter/ground = ExtResource("2_241n7")
+shader_parameter/dolomite = 0.0
+shader_parameter/rect = Vector4(-3227.292, 1550.519, 737.5, 300)

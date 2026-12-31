@@ -1,0 +1,7 @@
+{"about": "Known heights used only to test cityground.py, never to fit it. Summits and survey points come from the map as well.",
+ "points": [
+  {"name": "Airport, runway 13R", "lat": 47.448706, "lon": 19.220758, "asl": 136.6, "source": "AIP Hungary LHBP AD 2.12, 2026-05-14"},
+  {"name": "Airport, runway 31L", "lat": 47.430475, "lon": 19.250247, "asl": 136.7, "source": "AIP Hungary LHBP AD 2.12, 2026-05-14"},
+  {"name": "Airport, runway 13L", "lat": 47.445422, "lon": 19.257550, "asl": 151.3, "source": "AIP Hungary LHBP AD 2.12, 2026-05-14"},
+  {"name": "Airport, runway 31R", "lat": 47.422950, "lon": 19.293856, "asl": 126.9, "source": "AIP Hungary LHBP AD 2.12, 2026-05-14"}
+ ]}

@@ -1,0 +1,2 @@
+[out:json][timeout:120][maxsize:1000000000];
+(way["building"](47.472,18.922,47.536,19.022);way["building"](47.522,19.022,47.536,19.088);way["building:part"](47.472,18.922,47.536,19.022);way["building:part"](47.522,19.022,47.536,19.088););out tags geom;(relation["building"]["type"="multipolygon"](47.472,18.922,47.536,19.022);relation["building"]["type"="multipolygon"](47.522,19.022,47.536,19.088););out geom;

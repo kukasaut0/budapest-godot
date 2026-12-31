@@ -1,0 +1,1 @@
+[out:json][timeout:170][maxsize:900000000];(way[landuse=forest](47.27,18.72,47.725,19.39);way[natural=wood](47.27,18.72,47.725,19.39);rel[landuse=forest](47.27,18.72,47.725,19.39);rel[natural=wood](47.27,18.72,47.725,19.39););out geom qt;

@@ -1,0 +1,7 @@
+Photograph on the model of the Hungarian National Museum (data/skins/natmuseum.png: gable and entablature), from Wikimedia Commons: straightened, its colours matched.
+The picture made from it carries the same licence.
+
+Magyar Nemzeti Múzeum főhomlokzat 2015.JPG
+  author: Hujber Tünde
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/8/86/Magyar_Nemzeti_M%C3%BAzeum_f%C5%91homlokzat_2015.JPG

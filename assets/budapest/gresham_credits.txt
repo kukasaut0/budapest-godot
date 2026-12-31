@@ -1,0 +1,7 @@
+Photograph on the model of the Gresham Palace (data/skins/gresham.png), from Wikimedia Commons: straightened, its colours matched, trees and cars covered.
+The picture made from it carries the same licence.
+
+Budapest, Gresham-palota, 27.jpg
+  author: Christo
+  licence: CC0
+  https://upload.wikimedia.org/wikipedia/commons/d/df/Budapest%2C_Gresham-palota%2C_27.jpg

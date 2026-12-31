@@ -1,0 +1,44 @@
+Photographs on the model of the Széchenyi baths (data/skins/szechenyi.png), from Wikimedia Commons: straightened, their colours matched, lamp posts, trees and passers-by covered.
+The combined picture carries the licence of its CC BY-SA parts.
+
+Széchenyi thermal bath, central hall, 2013 Budapest (366) (13227903164).jpg
+  author: xorge
+  licence: CC BY-SA 2.0
+  https://upload.wikimedia.org/wikipedia/commons/1/12/Sz%C3%A9chenyi_thermal_bath%2C_central_hall%2C_2013_Budapest_%28366%29_%2813227903164%29.jpg
+  used for: door, gable and side bays of the front
+
+Széchenyi thermal bath, Budapest 3.jpg
+  author: Slyronit
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/7/7f/Sz%C3%A9chenyi_thermal_bath%2C_Budapest_3.jpg
+  used for: wings, pavilions and their drums
+
+Széchenyi thermal bath, central hall dome, 2013 Budapest (365) (13227908964).jpg
+  author: xorge
+  licence: CC BY-SA 2.0
+  https://upload.wikimedia.org/wikipedia/commons/6/6d/Sz%C3%A9chenyi_thermal_bath%2C_central_hall_dome%2C_2013_Budapest_%28365%29_%2813227908964%29.jpg
+  used for: drum of the great dome
+
+Széchenyi Thermal Bath - panoramio (3).jpg
+  author: Mister No
+  licence: CC BY 3.0
+  https://upload.wikimedia.org/wikipedia/commons/b/b7/Sz%C3%A9chenyi_Thermal_Bath_-_panoramio_%283%29.jpg
+  used for: side wings
+
+Széchenyi thermal bath, pool, Budapest 12 55 53 211000.jpg
+  author: Robot8A
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/2/26/Sz%C3%A9chenyi_thermal_bath%2C_pool%2C_Budapest_12_55_53_211000.jpg
+  used for: halls with domes at the pools
+
+Budapest Széchenyi Baths R01.jpg
+  author: Marc Ryckaert (MJJR)
+  licence: CC BY 3.0
+  https://upload.wikimedia.org/wikipedia/commons/7/71/Budapest_Sz%C3%A9chenyi_Baths_R01.jpg
+  used for: ring of cabins
+
+Széchenyi thermal bath, Budapest 2.jpg
+  author: Slyronit
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/a/ae/Sz%C3%A9chenyi_thermal_bath%2C_Budapest_2.jpg
+  used for: round hall

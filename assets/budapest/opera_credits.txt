@@ -1,0 +1,7 @@
+Photograph on the model of the Opera House (data/skins/opera.png), from Wikimedia Commons: straightened, darkened a little, lamps and a statue covered.
+
+Hungarian State Opera House in Budapest.jpg
+  author: Jeremy Oakley
+  licence: CC BY 2.0
+  https://upload.wikimedia.org/wikipedia/commons/7/7e/Hungarian_State_Opera_House_in_Budapest.jpg
+  used for: the front, the porch, the wings and the stone of the whole house

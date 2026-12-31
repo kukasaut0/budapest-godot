@@ -1,0 +1,12 @@
+{
+ "building sunk in the ground": 1,
+ "large building under 2.5 m": 4,
+ "post in a carriageway": 17,
+ "post on a track": 5,
+ "road leaning over 15 % sideways": 35,
+ "road steeper than it can be": 44,
+ "street object inside a building": 2,
+ "street object over 1 m off the ground": 2,
+ "too little headroom under a bridge": 2,
+ "wall over 45 m": 40
+}

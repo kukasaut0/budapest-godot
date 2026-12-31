@@ -1,0 +1,1 @@
+[out:json][timeout:170][maxsize:900000000];(way[natural=water](47.27,18.72,47.725,19.39);rel[natural=water](47.27,18.72,47.725,19.39);way[highway~"^(motorway|trunk|primary|secondary|tertiary)$"](47.27,18.72,47.725,19.39););out geom qt;

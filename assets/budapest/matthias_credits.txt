@@ -1,0 +1,14 @@
+Photographs laid on the Matthias Church model (data/skins/matthias.png), from Wikimedia Commons.
+They are cropped, scaled and evened out in colour, and repeated on sides no photograph shows. The roof pattern is drawn, after a photograph. The combined picture contains Creative Commons material; see each licence.
+
+Matthias Church, Budapest, 2017.jpg
+  author: Stefan Schäfer, Lich
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/1/15/Matthias_Church%2C_Budapest%2C_2017.jpg
+  used for: west front, north tower, upper stages of the south tower, wall stone
+
+Hungary-02195 - Matthias Church (32458227992).jpg
+  author: Dennis G. Jarvis
+  licence: CC BY-SA 2.0
+  https://upload.wikimedia.org/wikipedia/commons/3/3e/Hungary-02195_-_Matthias_Church_%2832458227992%29.jpg
+  used for: foot, buttresses and slanting sides of the south tower

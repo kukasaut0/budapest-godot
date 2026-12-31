@@ -1,0 +1,17 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/budapest/fence.gdshader" id="1_2ppui"]
+[ext_resource type="Texture2DArray" path="res://assets/budapest/leaf.res" id="2_t1sjd"]
+[ext_resource type="Texture2D" path="res://assets/budapest/noise.res" id="3_4ayg4"]
+[ext_resource type="Texture2DArray" path="res://assets/budapest/surf_a.res" id="4_2jph4"]
+[ext_resource type="Texture2DArray" path="res://assets/budapest/surf_n.res" id="5_xlpt1"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_2ppui")
+shader_parameter/lamp_rect = Vector4(0, 0, 0, 0)
+shader_parameter/lamp_rect2 = Vector4(0, 0, 0, 0)
+shader_parameter/surf_a = ExtResource("4_2jph4")
+shader_parameter/surf_n = ExtResource("5_xlpt1")
+shader_parameter/noise_tex = ExtResource("3_4ayg4")
+shader_parameter/leaf_tex = ExtResource("2_t1sjd")

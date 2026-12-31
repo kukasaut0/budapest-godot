@@ -1,0 +1,79 @@
+{
+  "offset": 0.0,
+  "streets": [
+    {"name": "Benczúr u. 11", "lat": 47.5098, "lon": 19.0724, "asl": 104.58, "source": "hidrogeologia.hu, Benczur u. 11 study (street pavement)"},
+    {"name": "Erzsébet tér well", "lat": 47.49797, "lon": 19.0531, "asl": 106.7, "source": "hidrogeologia.hu, Benczur u. 11 study (well rim)"},
+    {"name": "Lovag u. 11", "lat": 47.5068, "lon": 19.058, "asl": 105.15, "source": "hidrogeologia.hu, Benczur u. 11 study (well rim)"},
+    {"name": "Szív u. 21", "lat": 47.5085, "lon": 19.07017, "asl": 104.73, "source": "hidrogeologia.hu, Benczur u. 11 study (well rim)"},
+    {"name": "Nyár u. 16", "lat": 47.4976, "lon": 19.0656, "asl": 103.17, "source": "hidrogeologia.hu, Benczur u. 11 study (well rim)"},
+    {"name": "Rottenbiller u. 50", "lat": 47.50491, "lon": 19.07433, "asl": 104.92, "source": "hidrogeologia.hu, Benczur u. 11 study (well rim)"},
+    {"name": "Rákóczi út 8/b", "lat": 47.49516, "lon": 19.06108, "asl": 105.52, "source": "hidrogeologia.hu, Dohany-Sip study 2021"},
+    {"name": "Dohány u. 1/b", "lat": 47.49508, "lon": 19.05951, "asl": 105.98, "source": "hidrogeologia.hu, Dohany-Sip study 2021"},
+    {"name": "Dohány u. 30/b", "lat": 47.49627, "lon": 19.06388, "asl": 104.65, "source": "hidrogeologia.hu, Dohany-Sip study 2021"},
+    {"name": "Kassák L. u. - Lőportár u.", "lat": 47.52096, "lon": 19.06445, "asl": 105.12, "source": "hidrogeologia.hu, Kassak L. u. study"},
+    {"name": "Tisza u. - Váci út", "lat": 47.52373, "lon": 19.06291, "asl": 105.05, "source": "hidrogeologia.hu, Kassak L. u. study"},
+    {"name": "Krúdy Gyula u.", "lat": 47.49034, "lon": 19.06889, "asl": 103.35, "source": "Jozsefvaros council, water main plan 2022"},
+    {"name": "Nyugati pályaudvar", "lat": 47.5104, "lon": 19.0565, "asl": 104.6, "source": "Terezvaros groundwater report 1992"},
+    {"name": "Dózsa György út", "lat": 47.5136, "lon": 19.077, "asl": 106.5, "source": "Terezvaros groundwater report 1992"},
+    {"name": "Dózsa György út - Szabolcs u.", "lat": 47.5195, "lon": 19.07124, "asl": 104.5, "source": "hidrogeologia.hu, Dozsa Gy. ut study 2007 (building zero level)"},
+    {"name": "Lehel u. 23-25", "lat": 47.51969, "lon": 19.06759, "asl": 104.0, "source": "hidrogeologia.hu, Dozsa Gy. ut study 2007"},
+    {"name": "József nádor tér", "lat": 47.49805, "lon": 19.05024, "asl": 105.59, "source": "hidrogeologia.hu, Jozsef nador ter study"},
+    {"name": "Kazinczy u. 43-45", "lat": 47.4993, "lon": 19.0611, "asl": 105.35, "source": "hidrogeologia.hu, Kazinczy hotel study (borehole 1.F)"}
+  ],
+  "points": [
+    {"name": "János-hegy", "lat": 47.51822, "lon": 18.9593, "asl": 527.0, "radius": 220, "source": "Wikipedia"},
+    {"name": "Gellért-hegy", "lat": 47.4869, "lon": 19.0465, "asl": 235.0, "radius": 260, "source": "Wikipedia"},
+    {"name": "Kissvábhegy", "lat": 47.50281, "lon": 19.01091, "asl": 257.0, "radius": 190, "source": "OpenStreetMap peak, ele"},
+    {"name": "Sas-hegy", "lat": 47.4820789, "lon": 19.0175242, "asl": 266.0, "radius": 90, "source": "OpenStreetMap peak, ele"},
+    {"name": "Sas-hegy, eastern top", "lat": 47.4822729, "lon": 19.0196539, "asl": 258.0, "radius": 70, "source": "OpenStreetMap peak, ele"},
+    {"name": "Sas-hegy, western top", "lat": 47.4821089, "lon": 19.0134325, "asl": 253.0, "radius": 80, "source": "OpenStreetMap peak, ele"},
+    {"name": "Sváb-hegy", "lat": 47.5005184, "lon": 18.9733166, "asl": 477.0, "radius": 230, "source": "Copernicus GLO-30 on open grass (the map says 480, higher than the tree tops there)"},
+    {"name": "Orbán-hegy", "lat": 47.4980528, "lon": 19.0020008, "asl": 297.0, "radius": 230, "source": "OpenStreetMap peak, ele"},
+    {"name": "Ördög-orom", "lat": 47.4818027, "lon": 18.9843018, "asl": 312.0, "radius": 60, "source": "OpenStreetMap peak, ele"},
+    {"name": "Ördög-orom, western knoll", "lat": 47.482013, "lon": 18.983174, "asl": 311.0, "radius": 60, "source": "kept just below the mapped top; the satellite model shows tree tops"},
+    {"name": "Széchenyi-hegy", "lat": 47.4970152, "lon": 18.9723446, "asl": 476.0, "radius": 200, "source": "Copernicus GLO-30 (the map says 482, higher than the tree tops there)"},
+    {"name": "Szekrényes-hegy", "lat": 47.476834, "lon": 18.935471, "asl": 364.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Ferenc-halom", "lat": 47.523996, "lon": 18.970041, "asl": 291.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Rupp-hegy", "lat": 47.474925, "lon": 18.979182, "asl": 257.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Pozsonyi-hegy", "lat": 47.530284, "lon": 18.939293, "asl": 372.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Hunyad-orom", "lat": 47.51389, "lon": 18.976689, "asl": 349.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "József-hegy", "lat": 47.523659, "lon": 19.026881, "asl": 234.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Vaskapu-hegy", "lat": 47.533765, "lon": 18.991979, "asl": 293.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Kis-Hárs-hegy", "lat": 47.530059, "lon": 18.966384, "asl": 362.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Farkas-hegy", "lat": 47.474925, "lon": 18.939792, "asl": 343.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Ferenc-hegy", "lat": 47.526691, "lon": 19.012588, "asl": 265.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Meredek-csúcs", "lat": 47.503784, "lon": 18.948601, "asl": 401.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Nagy-Hárs-hegy", "lat": 47.533091, "lon": 18.955082, "asl": 454.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Rókus-hegy", "lat": 47.517483, "lon": 19.013419, "asl": 222.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Isten-hegy", "lat": 47.500752, "lon": 18.991481, "asl": 372.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Kis-Gellért-hegy", "lat": 47.486379, "lon": 19.02871, "asl": 155.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "summit", "lat": 47.480764, "lon": 18.939958, "asl": 351.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "Magas-kő", "lat": 47.494351, "lon": 18.946606, "asl": 351.0, "radius": 120, "source": "OpenStreetMap peak, ele"},
+    {"name": "summit", "lat": 47.49233, "lon": 18.930318, "asl": 288.0, "radius": 120, "source": "OpenStreetMap peak, ele"}
+  ],
+  "plains": [
+    {"name": "Lágymányos", "outline": [[47.4846, 19.053431, 105.8], [47.484367, 19.052713, 105.5], [47.483846, 19.052274, 105.2], [47.483127, 19.052607, 105.0], [47.482318, 19.052274, 105.0], [47.48133, 19.051875, 105.0], [47.480522, 19.051516, 105.0], [47.479938, 19.051011, 105.0], [47.479318, 19.049947, 105.0], [47.479049, 19.049442, 105.0], [47.478546, 19.048285, 105.0], [47.478231, 19.047288, 105.2], [47.478321, 19.045826, 105.8], [47.478635, 19.043299, 106.8], [47.478995, 19.041278, 107.8], [47.479354, 19.039949, 108.6], [47.479848, 19.037835, 109.8], [47.480387, 19.036784, 110.6], [47.480926, 19.035229, 111.8], [47.478635, 19.034524, 109.5], [47.476749, 19.034856, 106.4], [47.474503, 19.034524, 105.6], [47.471898, 19.034258, 105.2], [47.471898, 19.043033, 105.4], [47.471898, 19.051011, 105.0], [47.471898, 19.059388, 104.6], [47.476839, 19.060584, 104.8], [47.480432, 19.057526, 104.6], [47.483127, 19.055532, 104.8], [47.484474, 19.054202, 105.4]], "rise": 0.24, "reach": 260, "source": "estimated: the open ground of the southern half stands at 104.5 to 106 m (Copernicus GLO-30 without its houses, as in cityground.py); the houses of Bartók Béla út lifted the data by 6 to 16 m"},
+    {"name": "Újlak and the Buda head of Margit híd", "outline": [[47.524449, 19.036252, 106.0], [47.523102, 19.036093, 105.6], [47.521305, 19.036252, 105.4], [47.519778, 19.035987, 105.4], [47.518521, 19.035588, 105.4], [47.517353, 19.035588, 105.5], [47.516454, 19.03592, 106.0], [47.515107, 19.035588, 108.6], [47.514029, 19.034989, 109.6], [47.513131, 19.034524, 110.4], [47.512053, 19.033926, 112.2], [47.511379, 19.033128, 114.6], [47.510975, 19.034258, 111.6], [47.511244, 19.035721, 108.6], [47.511514, 19.037449, 107.0], [47.511514, 19.039178, 105.2], [47.514568, 19.039975, 104.6], [47.51906, 19.039178, 104.4], [47.524, 19.039311, 104.6]], "rise": 0.24, "reach": 260, "source": "estimated: Frankel Leó út runs level at the foot of Rózsadomb a little above the quay; the houses lifted the data by 5 to 10 m"}
+  ],
+  "strips": [
+    {"name": "ramp from Szent Gellért rakpart", "line": [[47.4879, 19.049362, 105.0], [47.488, 19.049176, 106.0], [47.4885, 19.048312, 113.0], [47.489, 19.047448, 119.5]], "half": 15, "fade": 16, "source": "estimated: an even climb of about 8 % between the embankment and Hegyalja út"},
+    {"name": "Szent Gellért rakpart", "line": [[47.485, 19.052607, 105.0], [47.4855, 19.052141, 105.0], [47.486, 19.051596, 105.0], [47.4865, 19.051051, 105.0], [47.487, 19.050519, 105.0], [47.4875, 19.049987, 105.0], [47.488, 19.049362, 105.0], [47.4885, 19.048897, 105.0], [47.489, 19.048365, 105.0], [47.4895, 19.047807, 105.0], [47.49, 19.047275, 105.0]], "half": 18, "fade": 14, "source": "estimated from Bem rakpart (104.4) and Lánchíd utca (107); the elevation data smears the cliff of Gellért Hill over the road, up to 18 m too high"},
+    {"name": "Clark Ádám tér", "line": [[47.498407, 19.040973, 105.5], [47.498183, 19.039537, 108.0]], "half": 46, "fade": 24, "source": "mouths of the Castle tunnel worked out from the 39.5 m shaft at its middle, the 6.1 m between them (Kosa-Szablyar 2002, showcaves.com) and the hilltop of the model, good to a few metres; the rest estimated"},
+    {"name": "Alagút utca", "line": [[47.49732, 19.035136, 114.1], [47.497087, 19.033061, 122.0]], "half": 15, "fade": 40, "source": "mouths of the Castle tunnel worked out from the 39.5 m shaft at its middle, the 6.1 m between them (Kosa-Szablyar 2002, showcaves.com) and the hilltop of the model, good to a few metres; the rest estimated"},
+    {"name": "Lánchíd utca", "line": [[47.497904, 19.040640, 106.7], [47.497401, 19.040946, 106.9], [47.496781, 19.041451, 107.2], [47.496188, 19.041996, 107.4]], "half": 13, "fade": 18, "source": "estimated: an even street between Clark Ádám tér and the pavement of the Castle Garden Bazaar; the elevation data shows the smoothed flank of the hill there, up to 8 m too high"},
+    {"name": "Fő utca", "line": [[47.498560, 19.040281, 106.6], [47.498740, 19.040361, 106.6], [47.499189, 19.040148, 106.7], [47.499863, 19.039909, 106.8], [47.500527, 19.039630, 107.0], [47.501426, 19.039244, 107.0], [47.502126, 19.038952, 107.0], [47.503052, 19.038579, 107.0], [47.504139, 19.038393, 107.0], [47.505100, 19.038220, 107.0], [47.505791, 19.038101, 107.0], [47.507022, 19.038167, 107.0], [47.507723, 19.038180, 107.0], [47.508406, 19.038313, 107.0], [47.509825, 19.038367, 107.0], [47.510669, 19.038340, 107.0], [47.511496, 19.038273, 107.0]], "half": 12, "fade": 85, "source": "estimated: an even street; the elevation data swings by up to 7 m there, left over from the houses beside it"},
+    {"name": "Bem rakpart", "line": [[47.500186, 19.040334, 104.4], [47.501336, 19.039989, 104.4], [47.502468, 19.039683, 104.5], [47.503914, 19.039430, 104.6], [47.504848, 19.039297, 104.6], [47.506016, 19.039218, 104.6], [47.507184, 19.039204, 104.6], [47.508379, 19.039178, 104.6], [47.510112, 19.039204, 104.6], [47.511559, 19.039244, 104.6], [47.512969, 19.039390, 104.4], [47.513894, 19.039616, 104.0]], "half": 8, "fade": 40, "source": "estimated: an even street; the elevation data swings by up to 6 m there, left over from the houses beside it"},
+    {"name": "Szabadság híd, Buda head", "line": [[47.484619, 19.052765, 104.8], [47.484815, 19.053146, 106.4], [47.484859, 19.05323, 106.4]], "half": 11, "fade": 28, "raise": true, "source": "estimated: quay at about 102.5 m, 4.06 m measured under Liberty Bridge (OpenStreetMap, maxheight:physical) and the girders; the approach climbs at most 4.5 %"},
+    {"name": "Szabadság híd, Pest head", "line": [[47.486984, 19.057343, 105.2], [47.486646, 19.056688, 107.0], [47.486602, 19.056604, 107.0]], "half": 11, "fade": 18, "raise": true, "source": "estimated: quay at about 102.5 m, 4.06 m measured under Liberty Bridge (OpenStreetMap, maxheight:physical) and the girders; the approach climbs at most 4.5 %"},
+    {"name": "Széchenyi lánchíd, Buda head", "line": [[47.498366, 19.040458, 106.2], [47.498427, 19.040777, 106.6], [47.498447, 19.04088, 106.6]], "half": 11, "fade": 18, "raise": true, "source": "estimated: quay at about 102.5 m, 4.06 m measured under Liberty Bridge (OpenStreetMap, maxheight:physical) and the girders; the approach climbs at most 4.5 %"},
+    {"name": "Széchenyi lánchíd, Pest head", "line": [[47.499657, 19.047185, 105.1], [47.499547, 19.046609, 106.4], [47.499527, 19.046507, 106.4]], "half": 11, "fade": 18, "raise": true, "source": "estimated: quay at about 102.5 m, 4.06 m measured under Liberty Bridge (OpenStreetMap, maxheight:physical) and the girders; the approach climbs at most 4.5 %"},
+    {"name": "Erzsébet híd, Buda head", "line": [[47.490037, 19.046536, 110.8], [47.490157, 19.046892, 110.0], [47.490189, 19.046988, 110.0]], "half": 11, "fade": 9, "raise": true, "source": "estimated: Döbrentei tér with its trams passes below, and the road behind comes down from the hill"}
+  ],
+  "patches": [
+    {"name": "Sas-hegy", "grid": "cop30.npz", "outlines": "sh2.json", "open": [8019020, 8019025], "region": 8019022, "reach": 260, "source": "Copernicus DEM GLO-30"},
+    {"name": "Ördög-orom", "grid": "cop30.npz", "outlines": "om.json sz2.json", "open": [6544275, 377469737, 377469736, 377469741, 436156322], "region": 6544275, "reach": 190, "source": "Copernicus DEM GLO-30"}
+  ],
+  "lifts": [
+    {"name": "Szállás-hegy", "lat": 47.471893, "lon": 18.93198, "add": 23.1, "radius": 139, "source": "OpenStreetMap peak, ele"}
+  ]
+}

@@ -1,0 +1,12 @@
+Photographs on the model of the New York Palace (data/skins/newyork.png), from Wikimedia Commons: straightened, their colours matched, flags, lamps and people covered.
+The picture made from them carries the same licence.
+
+New York palota 2023 áprilisában11.jpg
+  author: 12akd
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/2/2f/New_York_palota_2023_%C3%A1prilis%C3%A1ban11.jpg
+
+New York palota 2023 áprilisában16.jpg
+  author: 12akd
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/9/9e/New_York_palota_2023_%C3%A1prilis%C3%A1ban16.jpg

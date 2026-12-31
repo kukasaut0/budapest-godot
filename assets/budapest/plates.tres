@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://assets/budapest/plates.gdshader" id="1_pcasb"]
+[ext_resource type="Texture2D" path="res://assets/budapest/plates.res" id="2_klda4"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_pcasb")
+shader_parameter/lamp_rect = Vector4(0, 0, 0, 0)
+shader_parameter/lamp_rect2 = Vector4(0, 0, 0, 0)
+shader_parameter/plates = ExtResource("2_klda4")

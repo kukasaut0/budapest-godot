@@ -1,0 +1,1 @@
+[out:json][timeout:170][maxsize:900000000];(way[landuse~"^(residential|industrial|commercial|retail|railway)$"](47.27,18.72,47.725,19.39);rel[landuse~"^(residential|industrial|commercial|retail)$"](47.27,18.72,47.725,19.39););out geom qt;

@@ -1,0 +1,8 @@
+Photograph laid on the Buda Palace model (data/skins/palace.png), from Wikimedia Commons.
+It is cropped and straightened, and parts covered (banner, statue, trees) are patched with other parts of the same picture; the north half uses the south half mirrored. The combined picture contains CC BY-SA 4.0 material and may be passed on under CC BY-SA 4.0.
+
+Buda Castle, Budapest.jpg
+  author: Michal Klajban
+  licence: CC BY-SA 4.0
+  https://upload.wikimedia.org/wikipedia/commons/c/c2/Buda_Castle%2C_Budapest.jpg
+  used for: river front

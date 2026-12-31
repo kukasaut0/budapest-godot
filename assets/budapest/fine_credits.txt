@@ -1,0 +1,14 @@
+Photographs on the model of the Museum of Fine Arts (data/skins/fine.png), from Wikimedia Commons: straightened, their colours matched.
+The combined picture carries the licence of its CC BY-SA parts.
+
+Szépművészeti Múzeum 1.JPG
+  author: V.Mariann
+  licence: CC BY-SA 3.0
+  https://upload.wikimedia.org/wikipedia/commons/5/50/Sz%C3%A9pm%C5%B1v%C3%A9szeti_M%C3%BAzeum_1.JPG
+  used for: figures of the gable, band with the name
+
+Budapest, Szépművészeti Múzeum, 72-es trolibusz.jpg
+  author: Christo
+  licence: CC0
+  https://upload.wikimedia.org/wikipedia/commons/4/44/Budapest%2C_Sz%C3%A9pm%C5%B1v%C3%A9szeti_M%C3%BAzeum%2C_72-es_trolibusz.jpg
+  used for: rough stone of the ground floor

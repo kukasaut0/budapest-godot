@@ -1,0 +1,11 @@
+Photograph on the model of St Stephen's Basilica (data/skins/basilica.png), from Wikimedia Commons: straightened, its colours evened out,
+people and lamps covered. The combined picture carries the same licence. Other photographs were only used for measuring.
+
+Budapest, St. Stephen's Basilica C16.jpg
+  author: When reusing, please credit me as
+
+
+author: Adam Kliczek, http://memoriesstay.co
+  licence: CC BY-SA 3.0
+  https://upload.wikimedia.org/wikipedia/commons/5/5f/Budapest%2C_St._Stephen%27s_Basilica_C16.jpg
+  used for: west front, towers, wall stone, copper

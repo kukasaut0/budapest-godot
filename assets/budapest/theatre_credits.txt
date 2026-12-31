@@ -1,0 +1,8 @@
+National Theatre and ziggurat: drawn in code (tools/budapest/arenas.py); no photograph is used in the game. Shapes after these Wikimedia Commons photographs (looked at only):
+- Columns, New National Theatre, 2016 Budapest.jpg - Globetrotter19, CC BY-SA 3.0
+- National Theatre facade, Bajor Gizi Park, 2016 Budapest.jpg - Globetrotter19, CC BY-SA 3.0
+- Boatlike part of the New National Theatre, Bajor Gizi Park, 2016 Budapest.jpg - Globetrotter19, CC BY-SA 3.0
+- Budapest - Nemzeti Színház (13).jpg - Fred Romero from Paris, France, CC BY 2.0
+- Budapest - Nemzeti Színház (12).jpg - Fred Romero from Paris, France, CC BY 2.0
+- Budapest - Nemzeti Színház (5).jpg - Fred Romero from Paris, France, CC BY 2.0
+Map outlines: (c) OpenStreetMap contributors, ODbL.

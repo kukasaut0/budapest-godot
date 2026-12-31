@@ -1,0 +1,20 @@
+{
+ "bars and sheet": 2,
+ "hedge": 4,
+ "iron": 1,
+ "mesh": 1,
+ "mesh: flyover": 72,
+ "mesh: grounds": 15,
+ "mesh: monfine": 13,
+ "mesh: monuments": 53,
+ "mesh: passages": 30,
+ "mesh: props": 121,
+ "mesh: subrails": 4,
+ "mesh: villafine": 1,
+ "mesh: villas": 13,
+ "post: bollard": 1,
+ "step: street": 75,
+ "wall": 7,
+ "wire": 1,
+ "wood": 1
+}

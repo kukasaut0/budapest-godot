@@ -1,0 +1,9 @@
+# what the build needs (tested with Python 3.12)
+numpy==2.5.5
+pillow==13.0.0
+shapely==2.2.0
+scipy==1.18.1
+scikit-learn==1.10.0
+osmium==4.4.0
+# only for crowns.py, bushes.py and carmodels.py, whose results are part of the project:
+# tifffile imagecodecs meshoptimizer fast-simplification
